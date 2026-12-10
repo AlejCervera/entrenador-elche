@@ -1,0 +1,186 @@
+entrenador,grupo,club,pais,tipo,division,liga_fd,desde,hasta,fuente_url,verificacion_division,nota
+Eduardo Coudet,A,Rosario Central,ARG,club,1a,ARG,2014-12-12,2016-12-16,https://en.wikipedia.org/wiki/Eduardo_Coudet,pendiente_football_data,Football-Data ARG empieza en 2012
+Eduardo Coudet,A,Tijuana,MEX,club,1a,MEX,2017-06-12,2017-10-30,https://en.wikipedia.org/wiki/Eduardo_Coudet,pendiente_football_data,
+Eduardo Coudet,A,Racing Club,ARG,club,1a,ARG,2017-12-17,2019-12-16,https://en.wikipedia.org/wiki/Eduardo_Coudet,pendiente_football_data,
+Eduardo Coudet,A,Internacional,BRA,club,1a,BRA,2019-12-16,2020-11-09,https://en.wikipedia.org/wiki/Eduardo_Coudet,pendiente_football_data,
+Eduardo Coudet,A,Celta,ESP,club,1a,SP1,2020-11-12,2022-11-02,https://en.wikipedia.org/wiki/Eduardo_Coudet,pendiente_football_data,
+Eduardo Coudet,A,Atletico Mineiro,BRA,club,1a,BRA,2022-11-19,2023-06-11,https://en.wikipedia.org/wiki/Eduardo_Coudet,pendiente_football_data,script original: 2023-01-01
+Eduardo Coudet,A,Internacional,BRA,club,1a,BRA,2023-07-19,2024-07-10,https://en.wikipedia.org/wiki/Eduardo_Coudet,pendiente_football_data,
+Eduardo Coudet,A,Alaves,ESP,club,1a,SP1,2024-12-02,2026-03-03,https://en.wikipedia.org/wiki/Eduardo_Coudet,pendiente_football_data,script original: hasta 2026-03-02
+Eduardo Coudet,A,River Plate,ARG,club,1a,ARG,2026-03-04,2026-08-27,https://en.wikipedia.org/wiki/Eduardo_Coudet,pendiente_football_data,AUSENTE en el script original
+Eduardo Berizzo,A,Estudiantes,ARG,club,1a,ARG,2011-02-04,2011-05-30,https://en.wikipedia.org/wiki/Eduardo_Berizzo,pendiente_football_data,anterior a la cobertura de Football-Data ARG
+Eduardo Berizzo,A,O'Higgins,CHI,club,1a,,2011-11-03,2014-06-02,https://en.wikipedia.org/wiki/Eduardo_Berizzo,sin_fuente_de_datos,Chile no está en Football-Data
+Eduardo Berizzo,A,Celta,ESP,club,1a,SP1,2014-06-02,2017-05-27,https://en.wikipedia.org/wiki/Eduardo_Berizzo,pendiente_football_data,
+Eduardo Berizzo,A,Sevilla,ESP,club,1a,SP1,2017-05-27,2017-12-22,https://en.wikipedia.org/wiki/Eduardo_Berizzo,pendiente_football_data,
+Eduardo Berizzo,A,Athletic Club,ESP,club,1a,SP1,2018-05-31,2018-12-04,https://en.wikipedia.org/wiki/Eduardo_Berizzo,pendiente_football_data,
+Eduardo Berizzo,A,Paraguay,PAR,seleccion,seleccion_absoluta,,2019-02-18,2021-10-15,https://en.wikipedia.org/wiki/Eduardo_Berizzo,no_aplica,selecciones sin datos de cuotas en Football-Data
+Eduardo Berizzo,A,Chile,CHI,seleccion,seleccion_absoluta,,2022-05-26,2023-11-16,https://en.wikipedia.org/wiki/Eduardo_Berizzo,no_aplica,el texto de la fuente dice 17/11/2023
+Eduardo Berizzo,A,Leon,MEX,club,1a,MEX,2024-09-07,2025-09-27,https://en.wikipedia.org/wiki/Eduardo_Berizzo,pendiente_football_data,Infobae (27/09/2025) dice que llegó en mayo: conflicto a contrastar
+Rubi,A,Vilassar de Mar,ESP,club,inferior,,2001-06-08,2003-06-30,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,categoría inferior a Segunda (comprobar ausencia en SP1/SP2)
+Rubi,A,L'Hospitalet,ESP,club,inferior,,2003-06-30,2004-07-01,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,
+Rubi,A,Sabadell,ESP,club,inferior,,2004-07-01,2005-02-28,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,el texto de la fuente dice 02/03/2005
+Rubi,A,Espanyol B,ESP,filial,filial,,2005-07-01,2008-03-10,https://en.wikipedia.org/wiki/Rubi_(footballer),no_aplica,
+Rubi,A,Ibiza,ESP,club,inferior,,2008-07-01,2008-11-03,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,
+Rubi,A,Benidorm,ESP,club,inferior,,2009-06-11,2010-07-01,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,
+Rubi,A,Girona,ESP,club,2a,SP2,2012-06-08,2013-06-28,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,
+Rubi,A,Valladolid,ESP,club,2a,SP2,2014-06-03,2015-07-06,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,
+Rubi,A,Levante,ESP,club,1a,SP1,2015-10-28,2016-05-26,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,script original: hasta 2016-06-30
+Rubi,A,Sporting Gijon,ESP,club,1a,SP1,2017-01-17,2017-06-10,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,
+Rubi,A,Huesca,ESP,club,2a,SP2,2017-06-23,2018-06-03,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,
+Rubi,A,Espanyol,ESP,club,1a,SP1,2018-06-03,2019-06-06,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,
+Rubi,A,Betis,ESP,club,1a,SP1,2019-06-06,2020-06-21,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,
+Rubi,A,Almeria,ESP,club,2a,SP2,2021-04-28,2022-06-30,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,corte de temporada el 30/06 (regla)
+Rubi,A,Almeria,ESP,club,1a,SP1,2022-07-01,2023-06-05,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,
+Rubi,A,Almeria,ESP,club,2a,SP2,2024-06-03,2026-06-30,https://en.wikipedia.org/wiki/Rubi_(footballer),pendiente_football_data,
+Philippe Montanier,A,Boulogne,FRA,club,inferior,,2004-07-01,2007-06-30,https://en.wikipedia.org/wiki/Philippe_Montanier,pendiente_football_data,National/CFA; división por temporada a validar
+Philippe Montanier,A,Boulogne,FRA,club,2a_fuera_lista,F2,2007-07-01,2009-06-03,https://en.wikipedia.org/wiki/Philippe_Montanier,pendiente_football_data,Ligue 2 no está en la lista cerrada
+Philippe Montanier,A,Valenciennes,FRA,club,1a,F1,2009-06-03,2011-06-04,https://en.wikipedia.org/wiki/Philippe_Montanier,texto_wikipedia,AUSENTE en el script original
+Philippe Montanier,A,Real Sociedad,ESP,club,1a,SP1,2011-06-04,2013-06-30,https://en.wikipedia.org/wiki/Philippe_Montanier,pendiente_football_data,
+Philippe Montanier,A,Rennes,FRA,club,1a,F1,2013-07-01,2016-01-20,https://en.wikipedia.org/wiki/Philippe_Montanier,texto_wikipedia,
+Philippe Montanier,A,Nottingham Forest,ENG,club,2a,E1,2016-06-27,2017-01-14,https://en.wikipedia.org/wiki/Philippe_Montanier,pendiente_football_data,
+Philippe Montanier,A,Francia sub-20,FRA,seleccion,seleccion_juvenil,,2017-11-02,2018-05-22,https://en.wikipedia.org/wiki/Philippe_Montanier,no_aplica,
+Philippe Montanier,A,Lens,FRA,club,2a_fuera_lista,F2,2018-05-22,2020-02-25,https://en.wikipedia.org/wiki/Philippe_Montanier,texto_wikipedia,
+Philippe Montanier,A,Standard Liege,BEL,club,1a,B1,2020-06-10,2020-12-26,https://en.wikipedia.org/wiki/Philippe_Montanier,pendiente_football_data,
+Philippe Montanier,A,Toulouse,FRA,club,2a_fuera_lista,F2,2021-06-23,2022-06-30,https://en.wikipedia.org/wiki/Philippe_Montanier,texto_wikipedia,
+Philippe Montanier,A,Toulouse,FRA,club,1a,F1,2022-07-01,2023-06-14,https://en.wikipedia.org/wiki/Philippe_Montanier,texto_wikipedia,el texto de la fuente dice 16/06/2023
+Philippe Montanier,A,Saint-Etienne,FRA,club,2a_fuera_lista,F2,2026-02-01,2026-06-06,https://en.wikipedia.org/wiki/Philippe_Montanier,pendiente_football_data,script original: hasta 2026-06-30
+Francisco Rodriguez,B,Almeria B,ESP,filial,filial,,2011-06-02,2013-06-29,"https://en.wikipedia.org/wiki/Francisco_(footballer,_born_1978)",no_aplica,
+Francisco Rodriguez,B,Almeria,ESP,club,1a,SP1,2013-06-29,2014-12-09,"https://en.wikipedia.org/wiki/Francisco_(footballer,_born_1978)",texto_wikipedia,
+Francisco Rodriguez,B,UCAM Murcia,ESP,club,2a,SP2,2016-12-13,2017-06-21,"https://en.wikipedia.org/wiki/Francisco_(footballer,_born_1978)",texto_wikipedia,
+Francisco Rodriguez,B,Lugo,ESP,club,2a,SP2,2017-06-21,2018-06-05,"https://en.wikipedia.org/wiki/Francisco_(footballer,_born_1978)",texto_wikipedia,
+Francisco Rodriguez,B,Cordoba,ESP,club,2a,SP2,2018-06-28,2018-08-02,"https://en.wikipedia.org/wiki/Francisco_(footballer,_born_1978)",texto_wikipedia,dimitió antes de empezar la liga (0 partidos)
+Francisco Rodriguez,B,Huesca,ESP,club,1a,SP1,2018-10-10,2019-05-19,"https://en.wikipedia.org/wiki/Francisco_(footballer,_born_1978)",texto_wikipedia,
+Francisco Rodriguez,B,Girona,ESP,club,2a,SP2,2020-06-30,2021-06-30,"https://en.wikipedia.org/wiki/Francisco_(footballer,_born_1978)",texto_wikipedia,
+Francisco Rodriguez,B,Elche,ESP,club,1a,SP1,2021-11-28,2022-10-04,"https://en.wikipedia.org/wiki/Francisco_(footballer,_born_1978)",texto_wikipedia,
+Francisco Rodriguez,B,Rayo Vallecano,ESP,club,1a,SP1,2023-06-28,2024-02-13,"https://en.wikipedia.org/wiki/Francisco_(footballer,_born_1978)",texto_wikipedia,
+Francisco Rodriguez,B,Santos Laguna,MEX,club,1a,MEX,2025-05-10,2026-02-17,"https://en.wikipedia.org/wiki/Francisco_(footballer,_born_1978)",texto_wikipedia,
+Sebastian Beccacece,B,Universidad de Chile,CHI,club,1a,,2016-01-11,2016-09-17,https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Beccacece,sin_fuente_de_datos,Chile no está en Football-Data
+Sebastian Beccacece,B,Defensa y Justicia,ARG,club,1a,ARG,2016-11-15,2017-06-28,https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Beccacece,pendiente_football_data,
+Sebastian Beccacece,B,Defensa y Justicia,ARG,club,1a,ARG,2018-07-07,2019-06-07,https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Beccacece,pendiente_football_data,
+Sebastian Beccacece,B,Independiente,ARG,club,1a,ARG,2019-06-07,2019-10-26,https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Beccacece,pendiente_football_data,
+Sebastian Beccacece,B,Racing Club,ARG,club,1a,ARG,2019-12-16,2020-12-26,https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Beccacece,pendiente_football_data,
+Sebastian Beccacece,B,Defensa y Justicia,ARG,club,1a,ARG,2021-02-15,2022-09-11,https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Beccacece,pendiente_football_data,
+Sebastian Beccacece,B,Elche,ESP,club,1a,SP1,2023-03-21,2023-06-30,https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Beccacece,pendiente_football_data,fecha de inicio a contrastar con prensa
+Sebastian Beccacece,B,Elche,ESP,club,2a,SP2,2023-07-01,2024-06-02,https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Beccacece,pendiente_football_data,
+Sebastian Beccacece,B,Ecuador,ECU,seleccion,seleccion_absoluta,,2024-08-01,2026-07-01,https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Beccacece,no_aplica,
+Luis Miguel Ramis,B,Real Madrid Castilla,ESP,filial,filial,,2016-01-05,2016-06-20,https://en.wikipedia.org/wiki/Luis_Miguel_Ramis,no_aplica,
+Luis Miguel Ramis,B,Almeria,ESP,club,2a,SP2,2017-03-14,2017-11-12,https://en.wikipedia.org/wiki/Luis_Miguel_Ramis,texto_wikipedia,
+Luis Miguel Ramis,B,Albacete,ESP,club,2a,SP2,2018-06-24,2020-02-03,https://en.wikipedia.org/wiki/Luis_Miguel_Ramis,texto_wikipedia,
+Luis Miguel Ramis,B,Tenerife,ESP,club,2a,SP2,2020-11-24,2023-05-28,https://en.wikipedia.org/wiki/Luis_Miguel_Ramis,texto_wikipedia,
+Luis Miguel Ramis,B,Espanyol,ESP,club,2a,SP2,2023-11-06,2024-03-12,https://en.wikipedia.org/wiki/Luis_Miguel_Ramis,texto_wikipedia,
+Luis Miguel Ramis,B,Burgos,ESP,club,2a,SP2,2024-10-31,2026-06-02,https://en.wikipedia.org/wiki/Luis_Miguel_Ramis,texto_wikipedia,
+Luis Miguel Ramis,B,Osasuna,ESP,club,1a,SP1,2026-06-10,2026-10-12,https://en.wikipedia.org/wiki/Luis_Miguel_Ramis,texto_wikipedia,
+Juan Pablo Vojvoda,C,Newell's Old Boys,ARG,interino,1a,ARG,2016-02-16,2016-02-22,https://en.wikipedia.org/wiki/Juan_Pablo_Vojvoda,no_aplica,interino: excluido
+Juan Pablo Vojvoda,C,Newell's Old Boys,ARG,interino,1a,ARG,2017-06-04,2017-06-27,https://en.wikipedia.org/wiki/Juan_Pablo_Vojvoda,no_aplica,interino: excluido
+Juan Pablo Vojvoda,C,Defensa y Justicia,ARG,club,1a,ARG,2017-10-12,2018-06-30,https://en.wikipedia.org/wiki/Juan_Pablo_Vojvoda,pendiente_football_data,el texto de la fuente dice que salió el 28/05/2018
+Juan Pablo Vojvoda,C,Talleres,ARG,club,1a,ARG,2018-07-01,2019-05-23,https://en.wikipedia.org/wiki/Juan_Pablo_Vojvoda,pendiente_football_data,
+Juan Pablo Vojvoda,C,Huracan,ARG,club,1a,ARG,2019-06-01,2019-09-15,https://en.wikipedia.org/wiki/Juan_Pablo_Vojvoda,pendiente_football_data,
+Juan Pablo Vojvoda,C,Union La Calera,CHI,club,1a,,2020-01-01,2021-02-18,https://en.wikipedia.org/wiki/Juan_Pablo_Vojvoda,sin_fuente_de_datos,Chile no está en Football-Data
+Juan Pablo Vojvoda,C,Fortaleza,BRA,club,1a,BRA,2021-05-05,2025-07-14,https://en.wikipedia.org/wiki/Juan_Pablo_Vojvoda,pendiente_football_data,
+Juan Pablo Vojvoda,C,Santos,BRA,club,1a,BRA,2025-08-22,2026-03-19,https://en.wikipedia.org/wiki/Juan_Pablo_Vojvoda,pendiente_football_data,
+Juan Pablo Vojvoda,C,Racing Club,ARG,club,1a,ARG,2026-06-22,2026-09-28,https://en.wikipedia.org/wiki/Juan_Pablo_Vojvoda,pendiente_football_data,La Nación: 13 partidos
+Juan Pablo Vojvoda,C,Fortaleza,BRA,club,2a_fuera_lista,,2026-11-10,2026-12-10,https://www.infobae.com/deportes/2026/11/12/el-atipico-contrato-que-firmo-vojvoda-tras-su-salida-de-racing-no-recibira-salario-y-tres-partidos-definiran-su-futuro/,no_aplica,Serie B; acuerdo para 3 partidos; continuidad no confirmada
+Diego Dabove,C,Racing de Olavarria,ARG,club,inferior,,2013-07-08,2013-10-15,https://en.wikipedia.org/wiki/Diego_Dabove,no_aplica,
+Diego Dabove,C,Godoy Cruz,ARG,club,1a,ARG,2017-12-13,2018-12-08,https://en.wikipedia.org/wiki/Diego_Dabove,pendiente_football_data,
+Diego Dabove,C,Argentinos Juniors,ARG,club,1a,ARG,2018-12-13,2021-01-12,https://en.wikipedia.org/wiki/Diego_Dabove,pendiente_football_data,
+Diego Dabove,C,San Lorenzo,ARG,club,1a,ARG,2021-01-19,2021-05-10,https://en.wikipedia.org/wiki/Diego_Dabove,pendiente_football_data,
+Diego Dabove,C,Bahia,BRA,club,1a,BRA,2021-08-18,2021-10-06,https://en.wikipedia.org/wiki/Diego_Dabove,pendiente_football_data,
+Diego Dabove,C,Banfield,ARG,club,1a,ARG,2021-10-26,2022-05-10,https://en.wikipedia.org/wiki/Diego_Dabove,pendiente_football_data,
+Diego Dabove,C,Huracan,ARG,club,1a,ARG,2022-05-26,2023-05-07,https://en.wikipedia.org/wiki/Diego_Dabove,pendiente_football_data,
+Diego Dabove,C,Instituto,ARG,club,1a,ARG,2023-06-07,2024-11-14,https://en.wikipedia.org/wiki/Diego_Dabove,pendiente_football_data,
+Diego Dabove,C,Tigre,ARG,club,1a,ARG,2025-01-02,2026-10-23,https://www.infobae.com/deportes/2026/10/24/diego-dabove-se-fue-de-tigre-el-clausura-ya-tuvo-ocho-cambios-de-tecnico-y-suman-27-en-la-temporada/,pendiente_football_data,dimisión tras perder con Atlético Tucumán
+Manolo Gonzalez,D,Montanesa,ESP,club,inferior,,2012-05-25,2014-06-20,https://en.wikipedia.org/wiki/Manolo_Gonz%C3%A1lez,no_aplica,
+Manolo Gonzalez,D,Badalona,ESP,club,inferior,,2014-06-20,2018-05-31,https://en.wikipedia.org/wiki/Manolo_Gonz%C3%A1lez,pendiente_football_data,
+Manolo Gonzalez,D,Ebro,ESP,club,inferior,,2018-05-31,2019-05-23,https://en.wikipedia.org/wiki/Manolo_Gonz%C3%A1lez,pendiente_football_data,
+Manolo Gonzalez,D,Badalona,ESP,club,inferior,,2019-10-07,2021-05-26,https://en.wikipedia.org/wiki/Manolo_Gonz%C3%A1lez,pendiente_football_data,
+Manolo Gonzalez,D,Pena Deportiva,ESP,club,inferior,,2021-06-08,2023-05-31,https://en.wikipedia.org/wiki/Manolo_Gonz%C3%A1lez,texto_wikipedia,Segunda Federación
+Manolo Gonzalez,D,Espanyol B,ESP,filial,filial,,2023-07-03,2024-03-12,https://en.wikipedia.org/wiki/Manolo_Gonz%C3%A1lez,no_aplica,
+Manolo Gonzalez,D,Espanyol,ESP,club,2a,SP2,2024-03-12,2024-06-30,https://en.wikipedia.org/wiki/Manolo_Gonz%C3%A1lez,texto_wikipedia,
+Manolo Gonzalez,D,Espanyol,ESP,club,1a,SP1,2024-07-01,2026-10-27,https://en.wikipedia.org/wiki/Manolo_Gonz%C3%A1lez,texto_wikipedia,
+Gaizka Garitano,D,Eibar B,ESP,filial,filial,,2010-05-25,2012-06-06,https://en.wikipedia.org/wiki/Gaizka_Garitano,no_aplica,
+Gaizka Garitano,D,Eibar,ESP,club,inferior,,2012-06-06,2013-06-30,https://en.wikipedia.org/wiki/Gaizka_Garitano,texto_wikipedia,Segunda B
+Gaizka Garitano,D,Eibar,ESP,club,2a,SP2,2013-07-01,2014-06-30,https://en.wikipedia.org/wiki/Gaizka_Garitano,texto_wikipedia,
+Gaizka Garitano,D,Eibar,ESP,club,1a,SP1,2014-07-01,2015-06-09,https://en.wikipedia.org/wiki/Gaizka_Garitano,texto_wikipedia,
+Gaizka Garitano,D,Valladolid,ESP,club,2a,SP2,2015-07-06,2015-10-21,https://en.wikipedia.org/wiki/Gaizka_Garitano,pendiente_football_data,
+Gaizka Garitano,D,Deportivo La Coruna,ESP,club,1a,SP1,2016-06-10,2017-02-27,https://en.wikipedia.org/wiki/Gaizka_Garitano,texto_wikipedia,
+Gaizka Garitano,D,Bilbao Athletic,ESP,filial,filial,,2017-06-07,2018-12-04,https://en.wikipedia.org/wiki/Gaizka_Garitano,no_aplica,
+Gaizka Garitano,D,Athletic Club,ESP,club,1a,SP1,2018-12-04,2021-01-03,https://en.wikipedia.org/wiki/Gaizka_Garitano,texto_wikipedia,
+Gaizka Garitano,D,Eibar,ESP,club,2a,SP2,2021-06-07,2023-06-09,https://en.wikipedia.org/wiki/Gaizka_Garitano,texto_wikipedia,
+Gaizka Garitano,D,Almeria,ESP,club,1a,SP1,2023-10-08,2024-03-13,https://en.wikipedia.org/wiki/Gaizka_Garitano,texto_wikipedia,
+Gaizka Garitano,D,Cadiz,ESP,club,2a,SP2,2024-12-08,2026-03-09,https://en.wikipedia.org/wiki/Gaizka_Garitano,texto_wikipedia,
+Diego Martinez,D,Arenas Armilla,ESP,club,inferior,,2006-07-01,2007-06-30,"https://en.wikipedia.org/wiki/Diego_Mart%C3%ADnez_(Spanish_footballer,_born_1980)",no_aplica,
+Diego Martinez,D,Motril,ESP,club,inferior,,2007-07-01,2009-06-30,"https://en.wikipedia.org/wiki/Diego_Mart%C3%ADnez_(Spanish_footballer,_born_1980)",no_aplica,
+Diego Martinez,D,Sevilla C,ESP,filial,filial,,2010-07-01,2011-06-30,"https://en.wikipedia.org/wiki/Diego_Mart%C3%ADnez_(Spanish_footballer,_born_1980)",no_aplica,
+Diego Martinez,D,Sevilla B,ESP,filial,filial,,2014-06-13,2017-06-14,"https://en.wikipedia.org/wiki/Diego_Mart%C3%ADnez_(Spanish_footballer,_born_1980)",no_aplica,filial (en Segunda 2016-17): excluido por definición
+Diego Martinez,D,Osasuna,ESP,club,2a,SP2,2017-06-14,2018-06-07,"https://en.wikipedia.org/wiki/Diego_Mart%C3%ADnez_(Spanish_footballer,_born_1980)",texto_wikipedia,
+Diego Martinez,D,Granada,ESP,club,2a,SP2,2018-06-14,2019-06-30,"https://en.wikipedia.org/wiki/Diego_Mart%C3%ADnez_(Spanish_footballer,_born_1980)",texto_wikipedia,
+Diego Martinez,D,Granada,ESP,club,1a,SP1,2019-07-01,2021-05-27,"https://en.wikipedia.org/wiki/Diego_Mart%C3%ADnez_(Spanish_footballer,_born_1980)",texto_wikipedia,
+Diego Martinez,D,Espanyol,ESP,club,1a,SP1,2022-05-31,2023-04-03,"https://en.wikipedia.org/wiki/Diego_Mart%C3%ADnez_(Spanish_footballer,_born_1980)",texto_wikipedia,
+Diego Martinez,D,Olympiacos,GRE,club,1a,G1,2023-06-20,2023-12-05,"https://en.wikipedia.org/wiki/Diego_Mart%C3%ADnez_(Spanish_footballer,_born_1980)",texto_wikipedia,
+Diego Martinez,D,Las Palmas,ESP,club,1a,SP1,2024-10-08,2025-06-05,"https://en.wikipedia.org/wiki/Diego_Mart%C3%ADnez_(Spanish_footballer,_born_1980)",texto_wikipedia,
+Diego Martinez,D,Galicia,ESP,seleccion,seleccion_no_fifa,,,,"https://en.wikipedia.org/wiki/Diego_Mart%C3%ADnez_(Spanish_footballer,_born_1980)",no_aplica,inicio 2024 o 2025 según la fuente; no es selección FIFA: excluida
+Paco Lopez,D,Villarreal C,ESP,filial,filial,,2004-06-30,2005-07-01,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),no_aplica,
+Paco Lopez,D,Catarroja,ESP,club,inferior,,2005-07-01,2008-07-22,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),no_aplica,
+Paco Lopez,D,Benidorm,ESP,club,inferior,,2008-07-22,2009-03-22,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),pendiente_football_data,
+Paco Lopez,D,Alcoyano,ESP,club,inferior,,2009-07-16,2011-04-11,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),pendiente_football_data,
+Paco Lopez,D,Cartagena,ESP,club,2a,SP2,2011-05-27,2011-09-19,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),pendiente_football_data,división a validar (Segunda 2011-12)
+Paco Lopez,D,Valencia Mestalla,ESP,filial,filial,,2012-10-24,2013-06-17,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),no_aplica,
+Paco Lopez,D,Villarreal C,ESP,filial,filial,,2013-11-13,2014-05-22,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),no_aplica,
+Paco Lopez,D,Villarreal B,ESP,filial,filial,,2014-05-22,2017-05-25,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),no_aplica,
+Paco Lopez,D,Levante B,ESP,filial,filial,,2017-06-22,2018-03-04,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),no_aplica,
+Paco Lopez,D,Levante,ESP,club,1a,SP1,2018-03-04,2021-10-03,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),texto_wikipedia,el texto de la fuente dice 04/10/2021
+Paco Lopez,D,Granada,ESP,club,2a,SP2,2022-11-09,2023-06-30,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),texto_wikipedia,
+Paco Lopez,D,Granada,ESP,club,1a,SP1,2023-07-01,2023-11-26,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),texto_wikipedia,
+Paco Lopez,D,Cadiz,ESP,club,2a,SP2,2024-06-01,2024-12-08,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),texto_wikipedia,
+Paco Lopez,D,Leganes,ESP,club,2a,SP2,2025-06-10,2025-12-04,https://en.wikipedia.org/wiki/Paco_L%C3%B3pez_(footballer),pendiente_football_data,
+Julian Calero,D,Alcobendas Sport,ESP,club,inferior,,2009-10-12,2010-05-15,https://en.wikipedia.org/wiki/Juli%C3%A1n_Calero,no_aplica,
+Julian Calero,D,Parla,ESP,club,inferior,,2010-10-15,2011-05-19,https://en.wikipedia.org/wiki/Juli%C3%A1n_Calero,no_aplica,
+Julian Calero,D,Parla,ESP,club,inferior,,2011-09-15,2012-06-14,https://en.wikipedia.org/wiki/Juli%C3%A1n_Calero,no_aplica,
+Julian Calero,D,Alcorcon B,ESP,filial,filial,,2012-12-26,2013-02-24,https://en.wikipedia.org/wiki/Juli%C3%A1n_Calero,no_aplica,
+Julian Calero,D,Atletico Pinto,ESP,club,inferior,,2014-03-26,2014-05-11,https://en.wikipedia.org/wiki/Juli%C3%A1n_Calero,no_aplica,
+Julian Calero,D,Navalcarnero,ESP,club,inferior,,2017-07-03,2018-06-05,https://en.wikipedia.org/wiki/Juli%C3%A1n_Calero,no_aplica,
+Julian Calero,D,Rayo Majadahonda,ESP,club,inferior,,2019-07-01,2020-03-03,https://en.wikipedia.org/wiki/Juli%C3%A1n_Calero,pendiente_football_data,Segunda B 2019-20 (a validar)
+Julian Calero,D,Burgos,ESP,club,inferior,,2020-06-30,2021-06-30,https://en.wikipedia.org/wiki/Juli%C3%A1n_Calero,pendiente_football_data,Segunda B 2020-21 (a validar)
+Julian Calero,D,Burgos,ESP,club,2a,SP2,2021-07-01,2023-05-31,https://en.wikipedia.org/wiki/Juli%C3%A1n_Calero,pendiente_football_data,
+Julian Calero,D,Cartagena,ESP,club,2a,SP2,2023-09-25,2024-06-06,https://en.wikipedia.org/wiki/Juli%C3%A1n_Calero,pendiente_football_data,
+Julian Calero,D,Levante,ESP,club,2a,SP2,2024-06-08,2025-06-30,https://en.wikipedia.org/wiki/Juli%C3%A1n_Calero,pendiente_football_data,
+Julian Calero,D,Levante,ESP,club,1a,SP1,2025-07-01,2025-11-30,https://en.wikipedia.org/wiki/Juli%C3%A1n_Calero,pendiente_football_data,
+Julian Calero,D,Oviedo,ESP,club,2a,SP2,2026-06-11,2026-11-09,https://en.wikipedia.org/wiki/Juli%C3%A1n_Calero,pendiente_football_data,
+Carlos Corberan,D,Doxa Katokopias,CYP,club,1a,,2016-11-29,2017-01-24,https://en.wikipedia.org/wiki/Carlos_Corber%C3%A1n,sin_fuente_de_datos,Chipre no está en Football-Data
+Carlos Corberan,D,Ermis Aradippou,CYP,club,1a,,2017-01-30,2017-05-31,https://en.wikipedia.org/wiki/Carlos_Corber%C3%A1n,sin_fuente_de_datos,Chipre no está en Football-Data
+Carlos Corberan,D,Huddersfield Town,ENG,club,2a,E1,2020-07-23,2022-07-07,https://en.wikipedia.org/wiki/Carlos_Corber%C3%A1n,pendiente_football_data,
+Carlos Corberan,D,Olympiacos,GRE,club,1a,G1,2022-08-01,2022-09-18,https://en.wikipedia.org/wiki/Carlos_Corber%C3%A1n,pendiente_football_data,
+Carlos Corberan,D,West Bromwich Albion,ENG,club,2a,E1,2022-10-25,2024-12-24,https://en.wikipedia.org/wiki/Carlos_Corber%C3%A1n,pendiente_football_data,
+Carlos Corberan,D,Valencia,ESP,club,1a,SP1,2024-12-24,2026-09-13,https://en.wikipedia.org/wiki/Carlos_Corber%C3%A1n,pendiente_football_data,
+Marcelino Garcia Toral,D,Lealtad,ESP,club,inferior,,1997-02-17,1998-06-30,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,no_aplica,
+Marcelino Garcia Toral,D,Sporting Gijon B,ESP,filial,filial,,2001-01-15,2003-07-19,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,no_aplica,
+Marcelino Garcia Toral,D,Sporting Gijon,ESP,club,2a,SP2,2003-07-19,2005-07-12,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Marcelino Garcia Toral,D,Recreativo,ESP,club,2a,SP2,2005-07-12,2006-06-30,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Marcelino Garcia Toral,D,Recreativo,ESP,club,1a,SP1,2006-07-01,2007-06-26,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Marcelino Garcia Toral,D,Racing Santander,ESP,club,1a,SP1,2007-06-26,2008-05-28,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Marcelino Garcia Toral,D,Zaragoza,ESP,club,2a,SP2,2008-05-28,2009-06-30,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Marcelino Garcia Toral,D,Zaragoza,ESP,club,1a,SP1,2009-07-01,2009-12-13,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Marcelino Garcia Toral,D,Racing Santander,ESP,club,1a,SP1,2011-02-09,2011-06-07,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Marcelino Garcia Toral,D,Sevilla,ESP,club,1a,SP1,2011-06-07,2012-02-06,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Marcelino Garcia Toral,D,Villarreal,ESP,club,2a,SP2,2013-01-14,2013-06-30,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Marcelino Garcia Toral,D,Villarreal,ESP,club,1a,SP1,2013-07-01,2016-08-10,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Marcelino Garcia Toral,D,Valencia,ESP,club,1a,SP1,2017-05-23,2019-09-11,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Marcelino Garcia Toral,D,Athletic Club,ESP,club,1a,SP1,2021-01-04,2022-05-24,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Marcelino Garcia Toral,D,Marseille,FRA,club,1a,F1,2023-06-23,2023-09-20,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Marcelino Garcia Toral,D,Villarreal,ESP,club,1a,SP1,2023-11-13,2026-05-24,https://en.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Toral,pendiente_football_data,
+Ernesto Valverde,D,Bilbao Athletic,ESP,filial,filial,,2002-06-30,2003-06-30,https://en.wikipedia.org/wiki/Ernesto_Valverde,no_aplica,
+Ernesto Valverde,D,Athletic Club,ESP,club,1a,SP1,2003-06-30,2005-06-21,https://en.wikipedia.org/wiki/Ernesto_Valverde,pendiente_football_data,
+Ernesto Valverde,D,Espanyol,ESP,club,1a,SP1,2006-05-26,2008-05-28,https://en.wikipedia.org/wiki/Ernesto_Valverde,pendiente_football_data,
+Ernesto Valverde,D,Olympiacos,GRE,club,1a,G1,2008-05-28,2009-05-08,https://en.wikipedia.org/wiki/Ernesto_Valverde,pendiente_football_data,
+Ernesto Valverde,D,Villarreal,ESP,club,1a,SP1,2009-06-02,2010-01-31,https://en.wikipedia.org/wiki/Ernesto_Valverde,pendiente_football_data,
+Ernesto Valverde,D,Olympiacos,GRE,club,1a,G1,2010-08-07,2012-05-31,https://en.wikipedia.org/wiki/Ernesto_Valverde,pendiente_football_data,
+Ernesto Valverde,D,Valencia,ESP,club,1a,SP1,2012-12-03,2013-06-02,https://en.wikipedia.org/wiki/Ernesto_Valverde,pendiente_football_data,
+Ernesto Valverde,D,Athletic Club,ESP,club,1a,SP1,2013-06-20,2017-05-23,https://en.wikipedia.org/wiki/Ernesto_Valverde,pendiente_football_data,
+Ernesto Valverde,D,Barcelona,ESP,club,1a,SP1,2017-05-29,2020-01-13,https://en.wikipedia.org/wiki/Ernesto_Valverde,pendiente_football_data,
+Ernesto Valverde,D,Athletic Club,ESP,club,1a,SP1,2022-06-30,2026-05-24,https://en.wikipedia.org/wiki/Ernesto_Valverde,pendiente_football_data,
+Martin Anselmi,referencia,Union La Calera,CHI,club,1a,,2021-12-17,2022-04-25,https://en.wikipedia.org/wiki/Mart%C3%ADn_Anselmi,sin_fuente_de_datos,solo referencia
+Martin Anselmi,referencia,Independiente del Valle,ECU,club,1a,,2022-05-30,2023-12-20,https://en.wikipedia.org/wiki/Mart%C3%ADn_Anselmi,sin_fuente_de_datos,Ecuador no está en Football-Data
+Martin Anselmi,referencia,Cruz Azul,MEX,club,1a,MEX,2024-01-01,2025-01-24,https://en.wikipedia.org/wiki/Mart%C3%ADn_Anselmi,pendiente_football_data,
+Martin Anselmi,referencia,Porto,POR,club,1a,P1,2025-01-27,2025-07-01,https://en.wikipedia.org/wiki/Mart%C3%ADn_Anselmi,pendiente_football_data,
+Martin Anselmi,referencia,Botafogo,BRA,club,1a,BRA,2025-12-22,2026-03-22,https://en.wikipedia.org/wiki/Mart%C3%ADn_Anselmi,pendiente_football_data,
+Martin Anselmi,referencia,Elche,ESP,club,1a,SP1,2026-06-13,2026-12-06,https://en.wikipedia.org/wiki/Mart%C3%ADn_Anselmi,pendiente_football_data,
