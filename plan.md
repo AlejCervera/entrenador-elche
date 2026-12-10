@@ -8,8 +8,8 @@ Fecha de corte de los datos: **10/12/2026**.
 |---|---|---|---|
 | 0 | Prensa, disponibilidad, etapas | Hecha (`candidatos.csv`, `etapas.csv`) | Parada 1 |
 | 1 | `PREREGISTRO.md` | Aprobado y congelado | Parada 2 (superada) |
-| 2 | Descarga, SQLite, cobertura real | **Hecha** | **Parada 3 (aquí estamos)** |
-| 3 | Rendimiento, contracción, Elo | Pendiente | |
+| 2 | Descarga, SQLite, cobertura real | Hecha | Parada 3 (superada) |
+| 3 | Rendimiento, contracción, Elo | **Hecha (aquí estamos)** | |
 | 4 | Llegadas a media temporada, estilo, plantilla, coste | Pendiente | |
 | 5 | Scorecard, sensibilidad, 4 gráficos | Pendiente | |
 | 6 | Notebook, README, post, informe `.docx` | Pendiente | |
@@ -77,7 +77,10 @@ Los puntos 2, 3 y 4 son datos que solo usa un bloque concreto: se recogen justo 
 5. Cargar todo en SQLite y cruzar nombres de equipos con una tabla explícita.
 6. Informe de cobertura. **Parar** si una descarga falla, un equipo no coincide o alguien baja del 50 %.
 
-### Fase 3. Rendimiento
+### Fase 3. Rendimiento (hecha)
+
+**Resultado:** τ² = 0. Al corregir el azar, los 17 candidatos reciben la misma nota de rendimiento (51,5). Detalle y consecuencias en `explicacion.md`, paso 9.
+
 Puntos reales menos esperados (SQL), bootstrap por bloques, contracción, probabilidad de ser el mejor, repetición con Elo propio. Desglose ataque/defensa y local/visitante.
 
 ### Fase 4. Resto de bloques
@@ -98,6 +101,9 @@ src/
   base_datos.py      carga en SQLite                                      [hecho]
   vistas.sql         agregaciones en SQL                                  [hecho]
   cobertura.py       porcentaje de carrera con datos                      [hecho]
+  cambios.py         cambios de entrenador desde Wikipedia                [hecho]
+  poblacion.py       etapas de todos los entrenadores de España           [hecho]
+  desglose.sql       casa/fuera, ataque/defensa                           [hecho]
   rendimiento.py     puntos esperados, bootstrap, contracción
   elo.py             segunda expectativa
   llegadas.py        antes/después con control; permanencias
@@ -124,6 +130,8 @@ salida/
 | Etapas dentro del código | Difícil de auditar | CSV y SQLite |
 
 ## 8. Riesgos conocidos
+
+- **El rendimiento no discrimina (visto en la Fase 3):** el 30 % del peso es igual para todos, así que el resultado final lo decidirán estilo, plantilla, permanencia, coste y disponibilidad. Además, el filtro "P(θ > 0) ≥ 75 %" del veredicto Recomendado lo cumplen todos. El informe tiene que decirlo bien claro.
 
 - **Vojvoda y Dabove (visto en la Fase 2):** no tienen ningún partido con tiros ni han dirigido en Europa, así que les faltan los bloques de estilo (20 %) y permanencia (15 %). Si además no hay salario publicado, solo queda el 55 % del peso y, por la regla prerregistrada del 65 %, serán "Sin datos suficientes".
 

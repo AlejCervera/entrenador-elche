@@ -98,6 +98,94 @@ Comparar lo que cada entrenador consiguió con lo que **se esperaba** de sus equ
 
 **Por qué:** un error en estas transformaciones no da ningún aviso; simplemente salen números falsos que parecen razonables.
 
+## Paso 8. Saber quién entrenaba a cada equipo (hecho)
+
+**Cómo ejecutarlo:** `python -m src.cambios` (no hace falta para reproducir los resultados: la tabla ya está en el repositorio).
+
+**Qué:** 583 cambios de entrenador en LaLiga y Segunda entre 2012-13 y 2025-26, sacados de la tabla "Managerial changes" de Wikipedia. Cada fila de `datos/manual/cambios_entrenador.csv` enlaza a la versión exacta del artículo.
+
+**Para qué:** para medir cuánto se diferencian los entrenadores entre sí hace falta mirarlos a todos, no solo a tus 17.
+
+**Cómo se comprobó que está bien:** se cruzó con las etapas de tus candidatos, recogidas por separado. 54 de 56 aparecen como cambio con menos de 20 días de diferencia; las otras 2 no son relevos (Garitano y Calero ya entrenaban al equipo cuando subió de Segunda B).
+
+**Un hueco:** Córdoba 2013-14 (Pablo Villa por Albert Ferrer) no tiene fecha en el artículo. No se ha inventado; ese cambio queda fuera.
+
+## Paso 9. Rendimiento (hecho): el resultado principal
+
+**Cómo ejecutarlo:** `python -m src.rendimiento`
+
+### Lo que consiguió cada uno
+
+Puntos por temporada de 38 partidos por encima de lo que esperaban las apuestas, **sin corregir el azar**:
+
+| Técnico | Partidos | Puntos extra | Intervalo 95 % | Con Elo |
+|---|---|---|---|---|
+| Calero | 188 | +7,1 | +1,9 a +10,6 | +3,8 |
+| Diego Martínez | 228 | +5,2 | 0,0 a +10,3 | +3,5 |
+| Marcelino | 665 | +5,2 | +2,1 a +8,0 | +5,8 |
+| Corberán | 259 | +4,3 | −1,9 a +10,8 | +3,6 |
+| Dabove | 278 | +4,2 | −1,5 a +10,5 | +4,8 |
+| Rubi | 413 | +3,6 | +0,3 a +6,5 | +4,9 |
+| Ramis | 302 | +2,9 | −2,7 a +7,8 | +2,5 |
+| Montanier | 523 | +2,8 | −0,1 a +5,8 | +4,1 |
+| Francisco Rodríguez | 274 | +1,9 | −3,2 a +6,2 | +0,1 |
+| Valverde | 685 | +1,9 | −1,5 a +5,1 | +2,5 |
+| Beccacece | 192 | +1,7 | −5,5 a +9,9 | +4,0 |
+| Garitano | 347 | +1,5 | −4,6 a +6,5 | +0,9 |
+| Vojvoda | 254 | +1,1 | −5,3 a +6,3 | +0,8 |
+| Paco López | 214 | +0,7 | −9,4 a +9,0 | −2,4 |
+| Manolo González | 98 | +0,7 | −7,5 a +5,0 | +0,2 |
+| Coudet | 342 | 0,0 | −5,1 a +4,9 | +2,4 |
+| Berizzo (42 % de cobertura) | 186 | −0,4 | −5,9 a +3,8 | −1,7 |
+| *Anselmi (referencia)* | 82 | +1,7 | −3,5 a +4,7 | +6,0 |
+
+Solo tres intervalos quedan enteros por encima de cero: Calero, Marcelino y Rubi.
+
+### Lo que queda al corregir el azar: nada distingue a unos de otros
+
+El prerregistro obliga a estimar cuánto se diferencian **de verdad** los entrenadores (τ²). Ha salido **cero**.
+
+**Qué significa:** en 537 etapas de entrenadores en España, las diferencias entre ellos frente a las apuestas no son mayores que las que saldrían tirando dados. De hecho son un poco menores (0,050 observado frente a 0,057 esperado por puro azar).
+
+**Consecuencias, aplicando el prerregistro tal cual:**
+
+- Todos reciben la misma estimación (+0,3 puntos) y la misma nota de rendimiento: **51,5**.
+- Cada uno tiene la misma probabilidad de ser el mejor en rendimiento: 1 de 16.
+- El bloque de más peso (30 %) no decide nada. El ranking final dependerá de los otros bloques.
+
+**Qué NO significa:**
+
+- No significa que los entrenadores den igual. Significa que **las apuestas ya cuentan con quién entrena** y que, con estos datos, no se puede demostrar que alguno las supere de forma sostenida.
+- No significa que la tabla de arriba sea falsa. Eso es lo que pasó. Lo que no se puede asegurar es que vaya a repetirse.
+
+**Comprobado que no es un fallo:** sale cero con la fórmula prerregistrada, con una más simple y exigiendo un mínimo de 20, 38 o 76 partidos por etapa. Con el Elo en lugar de las cuotas, también.
+
+**Un efecto raro que hay que declarar:** al ser τ² cero, el modelo da un 100 % de probabilidad de que cada técnico esté por encima de lo esperado (todos en +0,3, sin margen). Ese número no informa de nada. En la práctica, la condición "P(θ > 0) ≥ 75 %" del veredicto **Recomendado** la cumplirá todo el mundo. El prerregistro no preveía este caso; no se cambia, pero hay que decirlo en el informe.
+
+**Cómo defenderlo en una frase:** "Antes de mirar los datos fijé que corregiría la suerte; al hacerlo, la ventaja de unos sobre otros desaparece, y prefiero contarlo a inventarme un ganador."
+
+### Exploratorio: ¿y si sí hubiera diferencias?
+
+Esto **no estaba en el prerregistro** y no cambia ningún veredicto. Se supone que los entrenadores se diferencian en cierta cantidad y se mira quién saldría primero:
+
+| Diferencia supuesta (puntos por temporada) | Primero | Probabilidad de ser el mejor |
+|---|---|---|
+| Pequeña (1,5) | Marcelino | 26 % (Calero 12 %) |
+| Media (3) | Marcelino y Calero | 21 % cada uno |
+| Grande (5) | Calero | 28 % (Diego Martínez y Marcelino 14 %) |
+
+Incluso suponiendo diferencias grandes, nadie pasa del 28 %. Detalle en `salida/exploratorio_tau.csv`.
+
+### Robustez con Elo
+
+El Elo es una segunda forma de calcular lo esperado, usando solo resultados anteriores. La correlación prerregistrada entre los dos rankings no se puede calcular (todos empatan). Como dato exploratorio, sin corregir el azar la correlación es 0,73: ambos métodos coinciden bastante.
+
+**Una precisión de implementación:** el prerregistro decía que los ascendidos empiezan con 1400, pero no qué pasa con los descendidos. Se les da 1500 cuando conocemos la división de la que bajan (Segunda española y francesa). El Elo no puntúa.
+
+### Casa, fuera, ataque y defensa
+
+En `salida/desglose.csv`. Es descriptivo y no puntúa. Ejemplo: Rubi suma +9,7 en casa y −2,5 fuera; Calero rinde parecido en ambos (+6,9 y +7,3).
+
 ---
 
 ## Las decisiones, explicadas
@@ -166,3 +254,4 @@ El encargo es comparar personas con pocos datos, no predecir partidos. Un modelo
 | 10/12/2026 | Redactados `plan.md`, `PREREGISTRO.md` (borrador) y este documento. Cobertura preliminar: Berizzo se queda en 42 %. |
 | 10/12/2026 | Prerregistro aprobado y congelado (commit `7bae854`). |
 | 10/12/2026 | Fase 2: descarga, base de datos, cobertura y tests. Todavía no se ha calculado ningún rendimiento. |
+| 10/12/2026 | Fase 3: cambios de entrenador, rendimiento y Elo. τ² = 0: el rendimiento no distingue entre candidatos. |
