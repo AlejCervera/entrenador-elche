@@ -1,0 +1,26 @@
+liga,nombre,nombre_fd,motivo
+ARG,Argentinos Juniors,Argentinos Jrs,abreviatura
+ARG,Estudiantes,Estudiantes L.P.,Estudiantes de La Plata
+ARG,Talleres,Talleres Cordoba,Talleres de Córdoba
+ARG,Colon Santa FE,Colon Santa Fe,mismo club con distinta grafía en la fuente
+MEX,Leon,Club Leon,nombre largo
+MEX,Tijuana,Club Tijuana,nombre largo
+BRA,Atletico Mineiro,Atletico-MG,abreviatura
+BRA,Botafogo,Botafogo RJ,Botafogo de Río de Janeiro
+SP1,Athletic Club,Ath Bilbao,abreviatura
+SP1,Deportivo La Coruna,La Coruna,abreviatura
+SP1,Espanyol,Espanol,grafía de la fuente
+SP1,Racing Santander,Santander,abreviatura
+SP1,Rayo Vallecano,Vallecano,abreviatura
+SP1,Real Sociedad,Sociedad,abreviatura
+SP1,Sporting Gijon,Sp Gijon,abreviatura
+SP2,Espanyol,Espanol,grafía de la fuente
+SP2,Sporting Gijon,Sp Gijon,abreviatura
+SP2,U.Las Palmas,Las Palmas,mismo club con dos nombres en la fuente
+SP2,Leonesa,Cultural Leonesa,mismo club con dos nombres en la fuente
+F2,Saint-Etienne,St Etienne,abreviatura
+E1,Huddersfield Town,Huddersfield,abreviatura
+E1,Nottingham Forest,Nott'm Forest,abreviatura
+E1,West Bromwich Albion,West Brom,abreviatura
+B1,Standard Liege,Standard,abreviatura
+G1,Olympiacos,Olympiakos,grafía de la fuente

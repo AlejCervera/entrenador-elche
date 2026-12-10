@@ -8,7 +8,7 @@ Fecha de corte de los datos: **10/12/2026**.
 |---|---|---|---|
 | 0 | Prensa, disponibilidad, etapas | Hecha (`candidatos.csv`, `etapas.csv`) | Parada 1 |
 | 1 | `PREREGISTRO.md` | Aprobado y congelado | Parada 2 (superada) |
-| 2 | Descarga, SQLite, cobertura real | Pendiente | Parada 3 |
+| 2 | Descarga, SQLite, cobertura real | **Hecha** | **Parada 3 (aquí estamos)** |
 | 3 | Rendimiento, contracción, Elo | Pendiente | |
 | 4 | Llegadas a media temporada, estilo, plantilla, coste | Pendiente | |
 | 5 | Scorecard, sensibilidad, 4 gráficos | Pendiente | |
@@ -60,9 +60,16 @@ Calculada solo con las fechas de `etapas.csv`. La cifra definitiva sale en la Fa
 
 Berizzo está por debajo del 50 % porque dirigió en Chile y a dos selecciones (Paraguay y Chile).
 
-## 5. Fases pendientes
+### Cobertura definitiva (Fase 2)
 
-### Fase 2. Datos
+Coincide con la preliminar. Detalle en `salida/cobertura.csv`, con partidos y partidos con estadísticas de cada técnico.
+
+## 5. Fases
+
+### Fase 2. Datos (puntos 1, 5 y 6 hechos)
+
+Los puntos 2, 3 y 4 son datos que solo usa un bloque concreto: se recogen justo antes de calcularlo (el 2 en la Fase 3; el 3 y el 4 en la Fase 4).
+
 1. Descargar Football-Data.co.uk (resultados, cuotas, tiros) a `datos/crudos/`, sin modificar.
 2. Recoger la tabla de cambios de entrenador de LaLiga y Segunda (artículos de temporada de Wikipedia, con URL).
 3. Descargar Understat (solo grandes ligas; descriptivo).
@@ -86,10 +93,11 @@ Nota total, intervalos, ranking global y por grupos, 10.000 combinaciones de pes
 
 ```
 src/
-  config.py          constantes, pesos, anclas (copia exacta del prerregistro)
-  descarga.py        descarga y guarda crudos
-  base_datos.py      carga en SQLite
-  sql/               consultas de agregación
+  config.py          constantes, pesos, anclas (copia del prerregistro)   [hecho]
+  descarga.py        descarga y guarda crudos                             [hecho]
+  base_datos.py      carga en SQLite                                      [hecho]
+  vistas.sql         agregaciones en SQL                                  [hecho]
+  cobertura.py       porcentaje de carrera con datos                      [hecho]
   rendimiento.py     puntos esperados, bootstrap, contracción
   elo.py             segunda expectativa
   llegadas.py        antes/después con control; permanencias
@@ -116,6 +124,8 @@ salida/
 | Etapas dentro del código | Difícil de auditar | CSV y SQLite |
 
 ## 8. Riesgos conocidos
+
+- **Vojvoda y Dabove (visto en la Fase 2):** no tienen ningún partido con tiros ni han dirigido en Europa, así que les faltan los bloques de estilo (20 %) y permanencia (15 %). Si además no hay salario publicado, solo queda el 55 % del peso y, por la regla prerregistrada del 65 %, serán "Sin datos suficientes".
 
 - **Coste:** los salarios de entrenadores rara vez se publican. El bloque puede quedar vacío para muchos.
 - **Estilo:** Argentina, Brasil y México no traen tiros. Dabove no tendrá bloque de estilo, y otros solo en parte.

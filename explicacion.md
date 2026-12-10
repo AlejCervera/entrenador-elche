@@ -45,6 +45,59 @@ Comparar lo que cada entrenador consiguió con lo que **se esperaba** de sus equ
 - **Berizzo queda como "Sin datos suficientes"** porque solo tenemos el 42 % de su carrera. Cambiar la regla para que un candidato concreto entre sería justo lo que el prerregistro quiere evitar.
 - **La referencia para la contracción y el grupo de control son LaLiga y Segunda.** Para saber cuánto varían los entrenadores hay que saber quién dirigía cada partido, y Football-Data no lo dice. Recogerlo a mano en España es asumible y es la liga que nos interesa. Contrapartida: las llegadas a media temporada en otros países no se miden.
 
+## Paso 4. Descargar los datos (hecho)
+
+**Cómo ejecutarlo:** `python -m src.descarga`
+
+**Qué:** 214 ficheros CSV de Football-Data.co.uk, de 11 ligas, guardados tal cual en `datos/crudos/`.
+
+**Por qué sin modificar:** si algo sale raro, siempre puedes volver al original. Todas las limpiezas están en el código, a la vista.
+
+**Para qué el manifiesto:** `datos/manifiesto.csv` guarda la URL y una huella (SHA-256) de cada fichero. Los CSV no se suben a GitHub, pero cualquiera puede descargarlos y comprobar que son idénticos.
+
+**Incidencia:** fallaron cinco ficheros de Grecia (2000 a 2005), porque la web no los sirve. No se necesitan: la primera etapa griega analizada empieza en 2008. Quedan excluidos de forma explícita en `src/config.py`.
+
+## Paso 5. Cargar en una base de datos (hecho)
+
+**Cómo ejecutarlo:** `python -m src.base_datos`
+
+**Qué:** 93.197 partidos y las etapas de los técnicos en SQLite.
+
+**Por qué SQL:** la pregunta "¿qué partidos dirigió cada uno?" es un cruce entre dos tablas (`JOIN`) por equipo y fechas. En `src/vistas.sql` se lee en diez líneas.
+
+**Tres problemas que aparecieron y cómo se resolvieron:**
+
+1. **Filas rotas.** Muchos ficheros antiguos tienen filas con comas de más. Tu script las descartaba en silencio (304 partidos solo en Segunda 2003-04). Ahora se recortan las columnas sobrantes tras comprobar que están vacías; si alguna tuviera datos, el programa se detiene.
+2. **Nombres distintos.** "Athletic Club" es "Ath Bilbao" en la fuente. Las equivalencias están en `datos/manual/equipos.csv`, una por fila y con su motivo. Si aparece un nombre sin pareja, el programa se detiene.
+3. **Mismo club escrito de dos formas** (por ejemplo "Las Palmas" y "U.Las Palmas"). Se unifican, porque si no el Elo los trataría como dos equipos.
+
+**Comprobaciones superadas:** cada temporada completa de LaLiga tiene 380 partidos y cada una de Segunda 462; ningún equipo juega dos veces el mismo día.
+
+**Cuotas:** 5.671 partidos no tienen ninguna de las cuotas prerregistradas. Entre los partidos de los candidatos son muy pocos: 12.
+
+## Paso 6. Cobertura (hecho)
+
+**Cómo ejecutarlo:** `python -m src.cobertura`
+
+**Qué:** para cada técnico, qué parte de su carrera podemos ver.
+
+**Resultado:**
+
+- Todos al 100 % salvo Corberán (93 %), Vojvoda (86 %), Beccacece (69 %) y **Berizzo (42 %)**.
+- Berizzo queda como "Sin datos suficientes", como decía el prerregistro.
+- **Dabove y Vojvoda no tienen ni un partido con tiros**, porque Argentina y Brasil no los publican en esta fuente. No tendrán nota de estilo. Tampoco de permanencia, que solo se mide en Europa. Si no encontramos su salario, no llegarán al 65 % de datos mínimo.
+- En España las estadísticas de tiros empiezan en 2005-06 en Primera y en 2017-18 en Segunda.
+
+**Ojo al defenderlo:** "Sin datos suficientes" no significa que sean peores. Significa que con estas fuentes no se puede saber.
+
+## Paso 7. Tests (hecho)
+
+**Cómo ejecutarlo:** `python -m pytest`
+
+**Qué:** siete pruebas con ejemplos que puedes calcular a mano. Por ejemplo, con cuotas 2, 4 y 4 las probabilidades tienen que ser 50 %, 25 % y 25 %.
+
+**Por qué:** un error en estas transformaciones no da ningún aviso; simplemente salen números falsos que parecen razonables.
+
 ---
 
 ## Las decisiones, explicadas
@@ -111,3 +164,5 @@ El encargo es comparar personas con pocos datos, no predecir partidos. Un modelo
 |---|---|
 | 10/12/2026 | Fase 0: disponibilidad y etapas verificadas. Decisiones de filtro, cobertura y Bragarnik aprobadas. |
 | 10/12/2026 | Redactados `plan.md`, `PREREGISTRO.md` (borrador) y este documento. Cobertura preliminar: Berizzo se queda en 42 %. |
+| 10/12/2026 | Prerregistro aprobado y congelado (commit `7bae854`). |
+| 10/12/2026 | Fase 2: descarga, base de datos, cobertura y tests. Todavía no se ha calculado ningún rendimiento. |
