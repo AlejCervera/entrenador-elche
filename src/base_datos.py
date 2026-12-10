@@ -105,7 +105,7 @@ def cargar_etapas(partidos: pd.DataFrame) -> pd.DataFrame:
     Si un nombre no existe en su liga, se detiene: seguir sin él borraría
     partidos del técnico sin que nadie lo viera.
     """
-    etapas = pd.read_csv(config.RAIZ / "etapas.csv", keep_default_na=False)
+    etapas = pd.read_csv(config.MANUAL / "etapas.csv", keep_default_na=False)
     nombres = alias()
     etapas["equipo_fd"] = [nombres.get((e.liga_fd, e.club), e.club)
                            for e in etapas.itertuples()]
@@ -128,7 +128,7 @@ def construir(ruta_bd: Path, partidos: pd.DataFrame, etapas: pd.DataFrame) -> No
         conexion.execute("CREATE INDEX i_local ON partidos (liga, local, fecha)")
         conexion.execute("CREATE INDEX i_visitante ON partidos (liga, visitante, fecha)")
         conexion.executescript(
-            (config.RAIZ / "src" / "vistas.sql").read_text(encoding="utf-8"))
+            (config.SQL / "vistas.sql").read_text(encoding="utf-8"))
     conexion.close()
 
 

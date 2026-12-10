@@ -1,6 +1,37 @@
+# --- Secretos y credenciales: nunca al repositorio ---
+.env
+.env.*
+*.key
+*.pem
+*.p12
+credentials*.json
+secrets*
+
+# --- Configuración local de herramientas ---
 .claude/
-datos/crudos/
-datos/*.sqlite
+.vscode/
+.idea/
+
+# --- Documentos de trabajo (solo en local) ---
+docs/
+*.docx
+~$*
+
+# --- Datos descargados o generados (se reconstruyen con el código) ---
+datos/*
+# Excepciones: tablas recogidas a mano, que no se pueden volver a descargar,
+# y el manifiesto con la huella de cada fichero descargado
+!datos/manual/
+!datos/manifiesto.csv
+*.sqlite
+salida/
+
+# --- Python y sistema ---
 __pycache__/
+*.pyc
 .pytest_cache/
+.ipynb_checkpoints/
 .venv/
+venv/
+.DS_Store
+Thumbs.db

@@ -4,6 +4,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 CRUDOS = RAIZ / "datos" / "crudos"
 MANUAL = RAIZ / "datos" / "manual"
+SQL = RAIZ / "src" / "sql"
 BD = RAIZ / "datos" / "elche.sqlite"
 SALIDA = RAIZ / "salida"
 

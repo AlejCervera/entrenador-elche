@@ -110,7 +110,7 @@ def main():
     partidos = pd.read_sql("SELECT * FROM partidos", conexion)
     equipo = pd.read_sql("SELECT * FROM partidos_equipo", conexion)
     tecnico = pd.read_sql("SELECT * FROM partidos_tecnico", conexion)
-    desglose = pd.read_sql((config.RAIZ / "src" / "desglose.sql").read_text(encoding="utf-8"),
+    desglose = pd.read_sql((config.SQL / "desglose.sql").read_text(encoding="utf-8"),
                            conexion)
     conexion.close()
     desglose.to_csv(config.SALIDA / "desglose.csv", index=False)
