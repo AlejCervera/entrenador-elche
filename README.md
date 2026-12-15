@@ -4,7 +4,7 @@ Análisis reproducible en Python y SQL de 16 candidatos al banquillo, con datos 
 
 > **Estado: análisis completo.** Resultado en una frase: **no hay un único recomendado**; tres nombres quedan por delante y sus intervalos se solapan.
 >
-> Para leerlo: [notebook de análisis](notebooks/analisis.ipynb) · [texto del post](post_linkedin.md) · [referencias APA 7](REFERENCIAS.md) (y [referencias.bib](referencias.bib) para Zotero). El informe con una ficha por entrenador se genera con `python -m src.informe` (ver «Informe»).
+> Para leerlo: [notebook de análisis](notebooks/analisis.ipynb) · [referencias APA 7](REFERENCIAS.md) (y [referencias.bib](referencias.bib) para Zotero). El informe con una ficha por entrenador se genera con `python -m src.informe` (ver «Informe»).
 
 ## Primer resultado
 
@@ -114,7 +114,6 @@ Los datos descargados no se incluyen en el repositorio. [datos/manifiesto.csv](d
 ├── PREREGISTRO.md          reglas fijadas antes de ver resultados
 ├── CAMBIOS_POSTERIORES.md  lo decidido después, marcado como exploratorio
 ├── REFERENCIAS.md          referencias APA 7 (referencias.bib para Zotero)
-├── post_linkedin.md        texto del post (≤150 palabras)
 ├── notebooks/analisis.ipynb  análisis comentado, ejecutado
 ├── src/
 │   ├── config.py           constantes y rutas
@@ -158,6 +157,10 @@ Los datos descargados no se incluyen en el repositorio. [datos/manifiesto.csv](d
 - Argentina, Brasil y México no tienen estadísticas de tiros en la fuente.
 - **Plantilla y coste no se han podido medir** con fuentes citables y comparables, y no se estiman. Por la regla de datos mínimos, algunos técnicos quedarán como «Sin datos suficientes».
 - La disponibilidad de los técnicos se basa en prensa y puede cambiar en cualquier momento.
+
+## Licencia
+
+Código con licencia MIT ([LICENSE](LICENSE)). Los datos no están cubiertos por ella: `cambios_entrenador.csv` procede de Wikipedia (CC BY-SA 4.0, atribución en las referencias), los resultados y cuotas son de Football-Data.co.uk y no se redistribuyen (se descargan con `src/descarga.py`), y las noticias solo se citan con enlace.
 
 ## Cambios posteriores al prerregistro
 
