@@ -2,7 +2,9 @@
 
 Análisis reproducible en Python y SQL de 16 candidatos al banquillo, con datos a **10 de diciembre de 2026**.
 
-> **Estado: scorecard calculado; falta el informe individual.** Resultado en una frase: **no hay un único recomendado**; tres nombres quedan por delante y sus intervalos se solapan.
+> **Estado: análisis completo.** Resultado en una frase: **no hay un único recomendado**; tres nombres quedan por delante y sus intervalos se solapan.
+>
+> Para leerlo: [notebook de análisis](notebooks/analisis.ipynb) · [texto del post](post_linkedin.md) · [referencias APA 7](REFERENCIAS.md) (y [referencias.bib](referencias.bib) para Zotero). El informe con una ficha por entrenador se genera con `python -m src.informe` (ver «Informe»).
 
 ## Primer resultado
 
@@ -28,7 +30,7 @@ Puntos por cada 38 partidos de liga por encima de lo esperado según las cuotas.
 | Philippe Montanier | 523 | +2,8 | −0,1 a +5,8 |
 | Francisco Rodríguez | 274 | +1,9 | −3,2 a +6,2 |
 | Ernesto Valverde | 685 | +1,9 | −1,5 a +5,1 |
-| Sebastián Beccacece | 192 | +1,7 | −5,5 a +9,9 |
+| Sebastián Beccacece | 192 | +1,7 | −5,7 a +10,0 |
 | Gaizka Garitano | 347 | +1,5 | −4,6 a +6,5 |
 | Juan Pablo Vojvoda | 254 | +1,1 | −5,3 a +6,3 |
 | Manolo González | 98 | +0,7 | −7,5 a +5,0 |
@@ -99,6 +101,8 @@ python -m src.permanencia    # permanencias en temporadas de riesgo
 python -m src.llegadas       # efecto de llegar a media temporada
 python -m src.scorecard      # notas, veredictos y sensibilidad
 python -m src.graficos       # los cuatro gráficos en figuras/
+python -m src.referencias    # REFERENCIAS.md y referencias.bib
+python -m src.informe        # docs/informe_entrenadores.md
 python -m pytest             # tests
 ```
 
@@ -108,6 +112,10 @@ Los datos descargados no se incluyen en el repositorio. [datos/manifiesto.csv](d
 
 ```
 ├── PREREGISTRO.md          reglas fijadas antes de ver resultados
+├── CAMBIOS_POSTERIORES.md  lo decidido después, marcado como exploratorio
+├── REFERENCIAS.md          referencias APA 7 (referencias.bib para Zotero)
+├── post_linkedin.md        texto del post (≤150 palabras)
+├── notebooks/analisis.ipynb  análisis comentado, ejecutado
 ├── src/
 │   ├── config.py           constantes y rutas
 │   ├── descarga.py         descarga de datos crudos
@@ -122,6 +130,8 @@ Los datos descargados no se incluyen en el repositorio. [datos/manifiesto.csv](d
 │   ├── llegadas.py         relevos a media temporada con control
 │   ├── scorecard.py        notas, veredictos y sensibilidad
 │   ├── graficos.py         los cuatro gráficos
+│   ├── referencias.py      referencias APA 7 y BibTeX
+│   ├── informe.py          informe en Markdown con una ficha por entrenador
 │   └── sql/                agregaciones
 ├── figuras/                gráficos para móvil
 ├── tests/                  pruebas de las transformaciones
@@ -137,6 +147,7 @@ Los datos descargados no se incluyen en el repositorio. [datos/manifiesto.csv](d
 | `etapas.csv` | Equipos y fechas de cada técnico, con URL por fila |
 | `cambios_entrenador.csv` | Relevos en LaLiga y Segunda, 2012-13 a 2025-26 |
 | `disponibilidad.csv` | Nota de disponibilidad, con motivo y fuente |
+| `fuentes_prensa.csv` | Las 39 noticias usadas: autor, fecha, título y qué se comprobó en cada una |
 | `equipos.csv`, `equipos_wikipedia.csv` | Equivalencias entre nombres de equipos |
 
 ## Limitaciones
@@ -156,10 +167,14 @@ Están listados en [CAMBIOS_POSTERIORES.md](CAMBIOS_POSTERIORES.md).
 
 Varios medios describen a Christian Bragarnik, máximo accionista del Elche, como [representante de Eduardo Coudet](https://officialpress.es/eduardo-coudet-candidato-al-banquillo-del-elche-cf-con-el-respaldo-de-su-vinculo-con-christian-bragarnik/). Coudet [dijo en 2021](https://www.diariolibre.com/actualidad/internacional/coudet-explica-su-relacion-con-bragarnik-KA24352796) que es un amigo y abogado que gestiona sus contratos, pero que no pertenece a su agencia.
 
+## Informe
+
+`python -m src.informe` escribe `docs/informe_entrenadores.md`: tabla resumen, método sin fórmulas, una ficha igual para cada uno de los 16 entrenadores (origen y disponibilidad, nota por bloque con su dato, argumentos a favor y en contra, riesgos, qué dato cambiaría el veredicto), opinión del analista en sección aparte, y anexos de no evaluados, sensibilidad, cobertura y referencias. Para el Word: `pandoc docs/informe_entrenadores.md -o docs/informe_entrenadores.docx`. La carpeta `docs/` y los `.docx` están en `.gitignore`, así que el informe no se sube salvo que se quite esa regla.
+
 ## Fuentes de datos (APA 7)
 
-Colaboradores de Wikipedia. (s. f.). *2025–26 La Liga*. Wikipedia. Recuperado el 10 de diciembre de 2026, de https://en.wikipedia.org/wiki/2025%E2%80%9326_La_Liga
+Lista completa, generada por `src/referencias.py`, en [REFERENCIAS.md](REFERENCIAS.md): Football-Data.co.uk, las 39 noticias y las páginas de Wikipedia usadas. Solo se citan fuentes que se abrieron y leyeron; no se citan artículos metodológicos que no se hayan abierto.
 
-Football-Data.co.uk. (s. f.). *Football results, statistics and betting odds data* [Conjunto de datos]. Recuperado el 10 de diciembre de 2026, de https://www.football-data.co.uk/
+Ejemplo: Football-Data.co.uk. (s. f.). *Football results, statistics & soccer betting odds data*. Recuperado el 10 de diciembre de 2026, de https://www.football-data.co.uk
 
 `cambios_entrenador.csv` procede de los artículos de cada temporada de Wikipedia (licencia CC BY-SA); cada fila enlaza a la revisión exacta utilizada.

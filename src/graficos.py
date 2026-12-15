@@ -197,7 +197,7 @@ def main():
     estilos(pd.read_csv(config.SALIDA / "estilo_mapa.csv", index_col=0))
     scorecard(t)
     sensibilidad(t)
-    print("Gráficos en", FIGURAS)
+    print("Gráficos en", FIGURAS.relative_to(config.RAIZ))
 
 
 if __name__ == "__main__":
