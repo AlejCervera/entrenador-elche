@@ -104,7 +104,8 @@ def nota(efecto_medio, m):
 def main():
     conexion = sqlite3.connect(config.BD)
     equipo = pd.read_sql("SELECT * FROM partidos_equipo WHERE liga IN ('SP1','SP2')", conexion)
-    etapas = pd.read_sql("SELECT * FROM etapas WHERE tipo='club' AND liga_fd IN ('SP1','SP2')",
+    etapas = pd.read_sql("SELECT * FROM etapas WHERE tipo='club' AND liga_fd IN ('SP1','SP2') "
+                         "AND grupo <> 'no_evaluado'",
                          conexion)
     conexion.close()
     equipo = equipo[equipo["temporada"].between(poblacion.PRIMERA, poblacion.ULTIMA)]

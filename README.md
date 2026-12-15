@@ -1,6 +1,6 @@
 # ¿Qué entrenador encaja mejor en el Elche CF?
 
-Análisis reproducible en Python y SQL de 17 candidatos al banquillo, con datos a **10 de diciembre de 2026**.
+Análisis reproducible en Python y SQL de 16 candidatos al banquillo, con datos a **10 de diciembre de 2026**.
 
 > **Estado: en desarrollo.** Están calculados rendimiento, estilo, permanencia, llegadas a media temporada y disponibilidad. Faltan el scorecard y el informe, así que **todavía no hay recomendación**.
 
@@ -31,14 +31,13 @@ Puntos por cada 38 partidos de liga por encima de lo esperado según las cuotas.
 | Sebastián Beccacece | 192 | +1,7 | −5,5 a +9,9 |
 | Gaizka Garitano | 347 | +1,5 | −4,6 a +6,5 |
 | Juan Pablo Vojvoda | 254 | +1,1 | −5,3 a +6,3 |
-| Paco López | 214 | +0,7 | −9,4 a +9,0 |
 | Manolo González | 98 | +0,7 | −7,5 a +5,0 |
 | Eduardo Coudet | 342 | 0,0 | −5,1 a +4,9 |
 | Eduardo Berizzo * | 186 | −0,4 | −5,9 a +3,8 |
 
 \* Solo el 42 % de su carrera está en los datos.
 
-Los intervalos se solapan casi por completo, y con 17 técnicos comparados es esperable que alguno destaque por casualidad.
+Los intervalos se solapan casi por completo, y con 16 técnicos comparados es esperable que alguno destaque por casualidad.
 
 ## Método
 
@@ -109,6 +108,10 @@ Los datos descargados no se incluyen en el repositorio. [datos/manifiesto.csv](d
 - Argentina, Brasil y México no tienen estadísticas de tiros en la fuente.
 - **Plantilla y coste no se han podido medir** con fuentes citables y comparables, y no se estiman. Por la regla de datos mínimos, algunos técnicos quedarán como «Sin datos suficientes».
 - La disponibilidad de los técnicos se basa en prensa y puede cambiar en cualquier momento.
+
+## Cambios posteriores al prerregistro
+
+Están listados en [CAMBIOS_POSTERIORES.md](CAMBIOS_POSTERIORES.md).
 
 ## Posible conflicto de interés
 

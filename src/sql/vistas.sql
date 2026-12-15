@@ -32,7 +32,8 @@ JOIN partidos_equipo p
  AND p.equipo = e.equipo_fd
  AND p.fecha > e.desde
  AND p.fecha <= e.hasta
-WHERE e.tipo = 'club';
+WHERE e.tipo = 'club'
+  AND e.grupo <> 'no_evaluado';   -- p. ej. quien ha fichado por un club
 
 -- Partidos por etapa, incluidas las que se quedan a cero.
 DROP VIEW IF EXISTS resumen_etapas;
