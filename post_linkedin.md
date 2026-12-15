@@ -2,7 +2,7 @@
 
 ![Scorecard: notas e intervalos de los candidatos](figuras/3_scorecard.png)
 
-Tras el despido de Anselmi me pregunté: ¿qué entrenador encaja mejor en el Elche CF? Y decidí responderlo aplicando lo que he aprendido en EDEM, donde empecé a formarme este año. Gracias por darme las herramientas y el criterio para pasar de la intuición a los datos.
+Tras el despido de Anselmi me pregunté: ¿qué entrenador encaja mejor en el Elche CF? Y decidí responderlo aplicando lo que he aprendido en el Máster en IA, Big Data y Cloud de EDEM, que empecé este año. Gracias por darme las herramientas y el criterio para pasar de la intuición a los datos.
 
 Usé datos públicos (cuotas de cierre de Football-Data, 2012-2026) y reglas fijadas antes de calcular.
 
