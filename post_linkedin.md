@@ -2,7 +2,9 @@
 
 ![Scorecard: notas e intervalos de los candidatos](figuras/3_scorecard.png)
 
-Gracias a la formación de EDEM he podido construir este análisis: ¿qué entrenador encaja mejor en el Elche CF?
+Empecé mi formación en EDEM este mismo año, y este análisis es fruto de lo aprendido en ella. Gracias por darme las herramientas y el criterio para llegar hasta aquí.
+
+La pregunta: ¿qué entrenador encaja mejor en el Elche CF?
 
 Usé datos públicos (cuotas de cierre de Football-Data, 2012-2026) y reglas fijadas antes de calcular.
 
