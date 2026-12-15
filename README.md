@@ -158,6 +158,10 @@ Los datos descargados no se incluyen en el repositorio. [datos/manifiesto.csv](d
 - **Plantilla y coste no se han podido medir** con fuentes citables y comparables, y no se estiman. Por la regla de datos mínimos, algunos técnicos quedarán como «Sin datos suficientes».
 - La disponibilidad de los técnicos se basa en prensa y puede cambiar en cualquier momento.
 
+## Aviso
+
+Es un ejercicio académico de análisis de datos hecho con información pública. No es una valoración personal ni profesional de ninguna de las personas citadas, no refleja información privilegiada y no tiene relación con el Elche CF ni con ningún candidato. Cada afirmación sobre una persona lleva su fuente en `datos/manual/`; si alguna es incorrecta, se corrige abriendo una incidencia.
+
 ## Licencia
 
 Código con licencia MIT ([LICENSE](LICENSE)). Los datos no están cubiertos por ella: `cambios_entrenador.csv` procede de Wikipedia (CC BY-SA 4.0, atribución en las referencias), los resultados y cuotas son de Football-Data.co.uk y no se redistribuyen (se descargan con `src/descarga.py`), y las noticias solo se citan con enlace.

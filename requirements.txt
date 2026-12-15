@@ -1,7 +1,9 @@
-pandas>=2.2
-numpy>=1.26
-scipy>=1.11
-matplotlib>=3.8
-scikit-learn>=1.4
-statsmodels>=0.14
-pytest>=8
+# Versiones con las que se ejecutó el análisis (Python 3.14)
+pandas==3.0.3
+numpy==2.4.6
+scipy==1.18.0
+matplotlib==3.11.0
+scikit-learn==1.9.0
+statsmodels==0.14.6
+pytest==9.0.3
+# Solo para ejecutar el notebook: jupyter y nbconvert
