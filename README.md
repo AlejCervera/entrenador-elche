@@ -2,7 +2,7 @@
 
 Análisis reproducible en Python y SQL de 16 candidatos al banquillo, con datos a **10 de diciembre de 2026**.
 
-> **Estado: en desarrollo.** Están calculados rendimiento, estilo, permanencia, llegadas a media temporada y disponibilidad. Faltan el scorecard y el informe, así que **todavía no hay recomendación**.
+> **Estado: scorecard calculado; falta el informe individual.** Resultado en una frase: **no hay un único recomendado**; tres nombres quedan por delante y sus intervalos se solapan.
 
 ## Primer resultado
 
@@ -39,6 +39,40 @@ Puntos por cada 38 partidos de liga por encima de lo esperado según las cuotas.
 
 Los intervalos se solapan casi por completo, y con 16 técnicos comparados es esperable que alguno destaque por casualidad.
 
+## Scorecard
+
+![Scorecard por bloques](figuras/3_scorecard.png)
+
+| Técnico | Veredicto | Nota | Intervalo 95 % | Prob. de ser el mejor | Confianza |
+|---|---|---:|---|---:|---|
+| Diego Martínez | Recomendado | 69 | 61 a 76 | 45 % | Media |
+| Garitano | Recomendado | 69 | 63 a 74 | 33 % | Media |
+| Ramis | Recomendado | 67 | 61 a 72 | 12 % | Media |
+| Montanier | Alternativa | 65 | 56 a 71 | 8 % | Media |
+| Francisco Rodríguez | Alternativa | 64 | 59 a 68 | 1 % | Media |
+| Manolo González | Alternativa | 63 | 57 a 68 | 0 % | Media |
+| Calero | Alternativa | 63 | 54 a 67 | 0 % | Media |
+| Marcelino | Alternativa | 60 | 54 a 64 | 0 % | Media |
+| Coudet | Alternativa | 58 | 53 a 63 | 0 % | Media |
+| Corberán | Alternativa | 54 | 49 a 58 | 0 % | Media |
+| Rubi | No recomendado | 49 | 45 a 54 | 0 % | Media |
+| Beccacece | No recomendado | 43 | 39 a 49 | 0 % | Media |
+
+**Sin datos suficientes** (no puntúan): Berizzo (42 % de cobertura), Dabove, Vojvoda y Valverde (les faltan bloques).
+
+**Cómo leerlo, con cautela:**
+
+- **Martínez, Garitano y Ramis** salen por delante, pero sus intervalos se solapan casi por completo. No se puede declarar un ganador.
+- **Sin el bloque de estilo, el primero sería Calero.** Y cambiando los pesos, Martínez gana en el 61 % de las combinaciones y Garitano en el 39 %. La clasificación no es estable.
+- **El estilo mide parecido con el Elche actual, no calidad.** «No recomendado» (Rubi, Beccacece) significa que puntúa bajo en estos criterios, no que sea peor entrenador. Rubi, por ejemplo, tiene un rendimiento en bruto de los mejores.
+- El rendimiento (30 % del peso) vale lo mismo para todos, así que el orden lo deciden el estilo y unas pocas permanencias y llegadas a media temporada (1 a 4 casos por técnico).
+- Los intervalos y la «probabilidad de ser el mejor» **no incluyen la incertidumbre del estilo ni de la disponibilidad**, así que son demasiado optimistas.
+- La condición del veredicto «probabilidad de rendir por encima de lo esperado ≥ 75 %» la cumplen todos por construcción (τ² = 0), así que no filtra nada.
+
+![Rendimiento](figuras/1_rendimiento.png)
+![Mapa de estilos](figuras/2_estilos.png)
+![Sensibilidad](figuras/4_sensibilidad.png)
+
 ## Método
 
 Las reglas se fijaron en [PREREGISTRO.md](PREREGISTRO.md) y se guardaron en Git **antes de descargar ningún resultado**, para no poder ajustarlas a un favorito.
@@ -48,7 +82,7 @@ Las reglas se fijaron en [PREREGISTRO.md](PREREGISTRO.md) y se guardaron en Git 
 3. **Contracción** (bayes empírico): cuanto menos informativos son los datos de un técnico, más se acerca su estimación a la media.
 4. **Robustez** con un Elo calculado sin usar información futura.
 
-Pesos del scorecard final: rendimiento 30 %, estilo 20 %, plantilla 20 %, permanencia 15 %, coste 10 %, disponibilidad 5 %.
+Pesos del scorecard: rendimiento 30 %, estilo 20 %, plantilla 20 %, permanencia 15 %, coste 10 %, disponibilidad 5 %. Plantilla y coste no se pudieron medir, y su peso se reparte entre los demás bloques.
 
 ## Reproducirlo
 
@@ -63,6 +97,8 @@ python -m src.rendimiento    # resultados en salida/
 python -m src.estilo         # perfiles de juego y PCA
 python -m src.permanencia    # permanencias en temporadas de riesgo
 python -m src.llegadas       # efecto de llegar a media temporada
+python -m src.scorecard      # notas, veredictos y sensibilidad
+python -m src.graficos       # los cuatro gráficos en figuras/
 python -m pytest             # tests
 ```
 
@@ -84,7 +120,10 @@ Los datos descargados no se incluyen en el repositorio. [datos/manifiesto.csv](d
 │   ├── estilo.py           perfiles de juego, PCA y distancias
 │   ├── permanencia.py      temporadas de riesgo
 │   ├── llegadas.py         relevos a media temporada con control
+│   ├── scorecard.py        notas, veredictos y sensibilidad
+│   ├── graficos.py         los cuatro gráficos
 │   └── sql/                agregaciones
+├── figuras/                gráficos para móvil
 ├── tests/                  pruebas de las transformaciones
 ├── datos/
 │   ├── manual/             tablas recogidas a mano, con su fuente
