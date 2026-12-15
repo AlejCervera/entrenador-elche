@@ -6,9 +6,9 @@ Tras el despido de Anselmi me pregunté: ¿qué entrenador encaja mejor en el El
 
 Usé datos públicos (cuotas de cierre de Football-Data, 2012-2026) y reglas fijadas antes de calcular.
 
-Resultado: **no hay un único recomendado.** Diego Martínez, Gaizka Garitano y Luis Miguel Ramis quedan «Recomendados», pero con intervalos que se solapan.
+Resultado: **no hay un único recomendado.** Diego Martínez, Gaizka Garitano y Luis Miguel Ramis quedan «Recomendados», con intervalos solapados.
 
-Lo más interesante: frente a lo que esperaban las cuotas, la variación entre entrenadores es indistinguible del azar. El rendimiento no separa a nadie y el orden lo marca el estilo de juego.
+Clave: frente a lo que esperaban las cuotas, la variación entre entrenadores es indistinguible del azar. El rendimiento no separa a nadie y el orden lo marca el estilo de juego.
 
 ⚠️ Limitación: plantilla y coste no tenían datos citables comparables, así que no puntúan para nadie.
 
