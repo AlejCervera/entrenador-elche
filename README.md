@@ -2,7 +2,7 @@
 
 Análisis reproducible en Python y SQL de 17 candidatos al banquillo, con datos a **10 de diciembre de 2026**.
 
-> **Estado: en desarrollo.** Está calculado el bloque de rendimiento. Faltan estilo, plantilla, permanencia, coste y disponibilidad, así que **todavía no hay recomendación**.
+> **Estado: en desarrollo.** Están calculados rendimiento, estilo, permanencia, llegadas a media temporada y disponibilidad. Faltan el scorecard y el informe, así que **todavía no hay recomendación**.
 
 ## Primer resultado
 
@@ -61,6 +61,9 @@ python -m src.descarga       # baja los CSV de Football-Data (unos minutos)
 python -m src.base_datos     # los carga en SQLite
 python -m src.cobertura      # qué parte de cada carrera está en los datos
 python -m src.rendimiento    # resultados en salida/
+python -m src.estilo         # perfiles de juego y PCA
+python -m src.permanencia    # permanencias en temporadas de riesgo
+python -m src.llegadas       # efecto de llegar a media temporada
 python -m pytest             # tests
 ```
 
@@ -79,6 +82,9 @@ Los datos descargados no se incluyen en el repositorio. [datos/manifiesto.csv](d
 │   ├── poblacion.py        etapas de todos los entrenadores de España
 │   ├── elo.py              expectativa alternativa
 │   ├── rendimiento.py      puntos frente a lo esperado
+│   ├── estilo.py           perfiles de juego, PCA y distancias
+│   ├── permanencia.py      temporadas de riesgo
+│   ├── llegadas.py         relevos a media temporada con control
 │   └── sql/                agregaciones
 ├── tests/                  pruebas de las transformaciones
 ├── datos/
@@ -92,6 +98,7 @@ Los datos descargados no se incluyen en el repositorio. [datos/manifiesto.csv](d
 | `candidatos.csv` | Cada nombre, con medio, fecha y URL |
 | `etapas.csv` | Equipos y fechas de cada técnico, con URL por fila |
 | `cambios_entrenador.csv` | Relevos en LaLiga y Segunda, 2012-13 a 2025-26 |
+| `disponibilidad.csv` | Nota de disponibilidad, con motivo y fuente |
 | `equipos.csv`, `equipos_wikipedia.csv` | Equivalencias entre nombres de equipos |
 
 ## Limitaciones
@@ -100,6 +107,7 @@ Los datos descargados no se incluyen en el repositorio. [datos/manifiesto.csv](d
 - Las cuotas incorporan la opinión del mercado sobre el entrenador, así que miden si supera su reputación, no solo lo bueno que es.
 - Que no se detecten diferencias no demuestra que no existan: puede que sean demasiado pequeñas para estos datos.
 - Argentina, Brasil y México no tienen estadísticas de tiros en la fuente.
+- **Plantilla y coste no se han podido medir** con fuentes citables y comparables, y no se estiman. Por la regla de datos mínimos, algunos técnicos quedarán como «Sin datos suficientes».
 - La disponibilidad de los técnicos se basa en prensa y puede cambiar en cualquier momento.
 
 ## Posible conflicto de interés
